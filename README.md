@@ -5,6 +5,8 @@
         Software developer, FFXIV lover, Linux enjoyer
         <br>
         <strong><small>beep... beep... beep...</small></strong>
+        <br>
+        Visit my blog in <a href="https://alvesafk.com">alvesafk.com!</a>
 </p>
 
 <h2>Current Stack</h2>
